@@ -1,0 +1,42 @@
+{
+  "name": "social-multichat",
+  "version": "1.0.0",
+  "description": "One combined live chat from Twitch, YouTube, Kick and TikTok for OBS. Runs locally, no API keys needed.",
+  "keywords": [
+    "obs",
+    "multichat",
+    "chat-overlay",
+    "twitch",
+    "youtube",
+    "kick",
+    "tiktok",
+    "streaming",
+    "livestream"
+  ],
+  "homepage": "https://github.com/CyrusZei/socialMultiChat#readme",
+  "bugs": {
+    "url": "https://github.com/CyrusZei/socialMultiChat/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/CyrusZei/socialMultiChat.git"
+  },
+  "license": "MIT",
+  "author": "Cyrus Zei",
+  "private": true,
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node --env-file-if-exists=.env src/index.js",
+    "dev": "node --watch --env-file-if-exists=.env src/index.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=22.9"
+  },
+  "dependencies": {
+    "tiktok-live-connector": "^2.5.0",
+    "ws": "^8.23.1",
+    "youtube-chat": "^2.2.0"
+  }
+}

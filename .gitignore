@@ -1,0 +1,27 @@
+# Dependencies
+node_modules/
+
+# Local settings (channel names, optional keys)
+.env
+.env.*
+!.env.example
+
+# Your own word replacement rules
+replacements.txt
+
+# Logs and runtime files
+logs/
+*.log
+npm-debug.log*
+.npm/
+
+# Editors and operating systems
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+
+# Tooling
+coverage/
+.claude/

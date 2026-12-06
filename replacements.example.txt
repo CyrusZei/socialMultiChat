@@ -1,0 +1,13 @@
+# Word replacements for the combined chat. One rule per line: word=replacement
+#
+#   fuck=sweet       replaces the whole word in any case (fuck, Fuck, FUCK)
+#   fuck*=sweet      * also catches longer words (fucking, fucked)
+#   son of a=bunny   phrases work too
+#   badword=         nothing after = removes the word
+#
+# Lines starting with # are ignored. Changes apply right away, no restart needed.
+#
+# To use this file, copy it to replacements.txt:
+#   cp replacements.example.txt replacements.txt
+
+fuck=sweet
